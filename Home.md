@@ -1,4 +1,4 @@
-# Welcome to the Arduino M0 Pro Playground wiki!
+# Arduino M0 Pro Playground wiki
 ## Mapping of board connections
 Board pin# | MCU pin | Label | MCU module 
 ---: | :---: | --- | ---
